@@ -1,0 +1,133 @@
+<mxfile host="app.diagrams.net" scale="1" border="0">
+  <diagram name="Page-1" id="-dZXIKOAtETGQNm5lx8c">
+    <mxGraphModel dx="1661" dy="1003" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=19;fontColor=#000000;" value="&lt;b&gt;Nexus — C4 Level 3: Component Diagram (Nexus Backend API)&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="820" x="300" y="15" as="geometry" />
+        </mxCell>
+        <mxCell id="ext_webui" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#EAEAEA;strokeColor=#000000;strokeWidth=1.2;fontColor=#000000;fontSize=12;" value="&lt;b&gt;Web UI&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot;&gt;[Container: HTML / CSS / JavaScript]&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:10.5px&quot;&gt;Browser client for inventory, pricing, orders, shipping, and authentication.&lt;/font&gt;" vertex="1">
+          <mxGeometry height="75" width="700" x="355" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="boundary_api" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1.5;dashed=1;dashPattern=8 5;verticalAlign=bottom;align=left;spacingLeft=12;spacingBottom=8;fontSize=12;fontColor=#000000;" value="&lt;b&gt;Nexus Backend API&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;[Container: Java / Spring Boot]&lt;/font&gt;" vertex="1">
+          <mxGeometry height="670" width="1520" x="40" y="175" as="geometry" />
+        </mxCell>
+        <mxCell id="c_auth" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;fontColor=#000000;fontSize=12;" value="&lt;b&gt;AuthController&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot;&gt;[Component: Spring @RestController]&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:10.5px&quot;&gt;Handles user login and access checks.&lt;/font&gt;" vertex="1">
+          <mxGeometry height="85" width="215" x="80" y="215" as="geometry" />
+        </mxCell>
+        <mxCell id="c_shipping" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;fontColor=#000000;fontSize=12;" value="&lt;b&gt;ShippingController&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot;&gt;[Component: Spring @RestController]&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:10.5px&quot;&gt;REST endpoints for shipment tracking.&lt;/font&gt;" vertex="1">
+          <mxGeometry height="85" width="215" x="325" y="215" as="geometry" />
+        </mxCell>
+        <mxCell id="c_pricing" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;fontColor=#000000;fontSize=12;" value="&lt;b&gt;PricingController&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot;&gt;[Component: Spring @RestController]&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:10.5px&quot;&gt;REST endpoints for pricing queries.&lt;/font&gt;" vertex="1">
+          <mxGeometry height="85" width="215" x="570" y="215" as="geometry" />
+        </mxCell>
+        <mxCell id="c_order" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;fontColor=#000000;fontSize=12;" value="&lt;b&gt;OrderController&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot;&gt;[Component: Spring @RestController]&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:10.5px&quot;&gt;REST endpoints for order submission.&lt;/font&gt;" vertex="1">
+          <mxGeometry height="85" width="215" x="815" y="215" as="geometry" />
+        </mxCell>
+        <mxCell id="c_inventory" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;fontColor=#000000;fontSize=12;" value="&lt;b&gt;InventoryController&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot;&gt;[Component: Spring @RestController]&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:10.5px&quot;&gt;REST endpoints for stock management.&lt;/font&gt;" vertex="1">
+          <mxGeometry height="85" width="215" x="1060" y="215" as="geometry" />
+        </mxCell>
+        <mxCell id="s_shipping" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;fontColor=#000000;fontSize=12;" value="&lt;b&gt;ShippingService&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot;&gt;[Component: Spring @Service]&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:10.5px&quot;&gt;Manages shipment scheduling and status updates.&lt;/font&gt;" vertex="1">
+          <mxGeometry height="90" width="215" x="325" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="s_pricing" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;fontColor=#000000;fontSize=12;" value="&lt;b&gt;PricingManager&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot;&gt;[Component: Spring @Service]&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:10.5px&quot;&gt;Applies pricing strategies to products and orders.&lt;/font&gt;" vertex="1">
+          <mxGeometry height="90" width="215" x="570" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="s_order" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;fontColor=#000000;fontSize=12;" value="&lt;b&gt;OrderManager&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot;&gt;[Component: Spring @Service]&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:10.5px&quot;&gt;Validates orders, applies pricing, and reserves stock.&lt;/font&gt;" vertex="1">
+          <mxGeometry height="90" width="215" x="815" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="s_inventory" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;fontColor=#000000;fontSize=12;" value="&lt;b&gt;InventoryService&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot;&gt;[Component: Spring @Service]&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:10.5px&quot;&gt;Updates stock levels and emits low-stock events.&lt;/font&gt;" vertex="1">
+          <mxGeometry height="90" width="215" x="1060" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="s_observer" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;fontColor=#000000;fontSize=12;" value="&lt;b&gt;RestockObserver&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot;&gt;[Component: In-Process Observer]&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:10.5px&quot;&gt;Runs restock logic and triggers audit &amp;amp; supplier calls.&lt;/font&gt;" vertex="1">
+          <mxGeometry height="90" width="215" x="1305" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="p_firestore" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;fontColor=#000000;fontSize=12;" value="&lt;b&gt;FirestoreGateway&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot;&gt;[Component: Spring @Repository / Data Access]&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:10.5px&quot;&gt;Centralizes database operations, transactions, validation, and error handling.&lt;/font&gt;" vertex="1">
+          <mxGeometry height="95" width="380" x="420" y="615" as="geometry" />
+        </mxCell>
+        <mxCell id="p_csv" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;fontColor=#000000;fontSize=12;" value="&lt;b&gt;CsvAuditWriter&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot;&gt;[Component: Java File Adapter]&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:10.5px&quot;&gt;Formats and appends restock audit records to CSV.&lt;/font&gt;" vertex="1">
+          <mxGeometry height="95" width="215" x="1060" y="615" as="geometry" />
+        </mxCell>
+        <mxCell id="p_supplier" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;fontColor=#000000;fontSize=12;" value="&lt;b&gt;SupplierAdapter&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot;&gt;[Component: Adapter / Stub]&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:10.5px&quot;&gt;Translates restock requests for the supplier system.&lt;/font&gt;" vertex="1">
+          <mxGeometry height="95" width="215" x="1305" y="615" as="geometry" />
+        </mxCell>
+        <mxCell id="ext_firestore" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#EAEAEA;strokeColor=#000000;strokeWidth=1.2;fontColor=#000000;fontSize=12;" value="&lt;b&gt;Firebase Cloud Firestore&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot;&gt;[Container: NoSQL Cloud Database]&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:10.5px&quot;&gt;Stores Inventory, Managers, Suppliers, Orders, and Shipments.&lt;/font&gt;" vertex="1">
+          <mxGeometry height="85" width="340" x="440" y="890" as="geometry" />
+        </mxCell>
+        <mxCell id="ext_csv" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#EAEAEA;strokeColor=#000000;strokeWidth=1.2;fontColor=#000000;fontSize=12;" value="&lt;b&gt;Local CSV Restock Audit Log&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot;&gt;[Container: Local File System]&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:10.5px&quot;&gt;Append-only CSV audit log.&lt;/font&gt;" vertex="1">
+          <mxGeometry height="85" width="225" x="1055" y="890" as="geometry" />
+        </mxCell>
+        <mxCell id="ext_supplier" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#D6D6D6;strokeColor=#000000;strokeWidth=1.2;fontColor=#000000;fontSize=12;" value="&lt;b&gt;Legacy Supplier System&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:10px&quot;&gt;[Software System]&lt;/font&gt;&lt;br&gt;&lt;font style=&quot;font-size:10.5px&quot;&gt;External supplier system (stubbed).&lt;/font&gt;" vertex="1">
+          <mxGeometry height="85" width="215" x="1305" y="890" as="geometry" />
+        </mxCell>
+        <mxCell id="e_ui_auth" edge="1" parent="1" source="ext_webui" style="endArrow=classic;html=1;strokeColor=#000000;strokeWidth=1.1;fontSize=9.5;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=0.05;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="c_auth" value="JSON/HTTPS">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_ui_ship" edge="1" parent="1" source="ext_webui" style="endArrow=classic;html=1;strokeColor=#000000;strokeWidth=1.1;fontSize=9.5;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=0.22;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="c_shipping" value="JSON/HTTPS">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_ui_price" edge="1" parent="1" source="ext_webui" style="endArrow=classic;html=1;strokeColor=#000000;strokeWidth=1.1;fontSize=9.5;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="c_pricing" value="JSON/HTTPS">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_ui_order" edge="1" parent="1" source="ext_webui" style="endArrow=classic;html=1;strokeColor=#000000;strokeWidth=1.1;fontSize=9.5;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=0.78;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="c_order" value="JSON/HTTPS">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_ui_inv" edge="1" parent="1" source="ext_webui" style="endArrow=classic;html=1;strokeColor=#000000;strokeWidth=1.1;fontSize=9.5;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=0.95;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="c_inventory" value="JSON/HTTPS">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_auth_gw" edge="1" parent="1" source="c_auth" style="endArrow=classic;html=1;strokeColor=#000000;strokeWidth=1.1;fontSize=9.5;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.1;entryY=0;entryDx=0;entryDy=0;" target="p_firestore" value="Verifies user via">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_ship_svc" edge="1" parent="1" source="c_shipping" style="endArrow=classic;html=1;strokeColor=#000000;strokeWidth=1.1;fontSize=9.5;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="s_shipping" value="Calls">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_price_svc" edge="1" parent="1" source="c_pricing" style="endArrow=classic;html=1;strokeColor=#000000;strokeWidth=1.1;fontSize=9.5;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="s_pricing" value="Calls">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_order_svc" edge="1" parent="1" source="c_order" style="endArrow=classic;html=1;strokeColor=#000000;strokeWidth=1.1;fontSize=9.5;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="s_order" value="Calls">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_inv_svc" edge="1" parent="1" source="c_inventory" style="endArrow=classic;html=1;strokeColor=#000000;strokeWidth=1.1;fontSize=9.5;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="s_inventory" value="Calls">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_order_price" edge="1" parent="1" source="s_order" style="endArrow=classic;html=1;strokeColor=#000000;strokeWidth=1.1;fontSize=9.5;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="s_pricing" value="Gets price">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_order_inv" edge="1" parent="1" source="s_order" style="endArrow=classic;html=1;strokeColor=#000000;strokeWidth=1.1;fontSize=9.5;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="s_inventory" value="Reserves">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_inv_obs" edge="1" parent="1" source="s_inventory" style="endArrow=classic;dashed=1;dashPattern=5 5;html=1;strokeColor=#000000;strokeWidth=1.1;fontSize=9.5;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="s_observer" value="Notifies">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_ship_gw" edge="1" parent="1" source="s_shipping" style="endArrow=classic;html=1;strokeColor=#000000;strokeWidth=1.1;fontSize=9.5;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.3;entryY=0;entryDx=0;entryDy=0;" target="p_firestore" value="Reads / writes">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_price_gw" edge="1" parent="1" source="s_pricing" style="endArrow=classic;html=1;strokeColor=#000000;strokeWidth=1.1;fontSize=9.5;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.65;entryY=0;entryDx=0;entryDy=0;" target="p_firestore" value="Reads rules">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_order_gw" edge="1" parent="1" source="s_order" style="endArrow=classic;html=1;strokeColor=#000000;strokeWidth=1.1;fontSize=9.5;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.85;entryY=0;entryDx=0;entryDy=0;" target="p_firestore" value="Persists orders">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_inv_gw" edge="1" parent="1" source="s_inventory" style="endArrow=classic;html=1;strokeColor=#000000;strokeWidth=1.1;fontSize=9.5;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.3;entryDx=0;entryDy=0;" target="p_firestore" value="Updates stock">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_obs_csv" edge="1" parent="1" source="s_observer" style="endArrow=classic;html=1;strokeColor=#000000;strokeWidth=1.1;fontSize=9.5;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="p_csv" value="Logs audit">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_obs_sup" edge="1" parent="1" source="s_observer" style="endArrow=classic;html=1;strokeColor=#000000;strokeWidth=1.1;fontSize=9.5;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="p_supplier" value="Restock request">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_gw_db" edge="1" parent="1" source="p_firestore" style="endArrow=classic;html=1;strokeColor=#000000;strokeWidth=1.1;fontSize=9.5;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="ext_firestore" value="Reads &amp;amp; writes [Firebase SDK]">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_csv_file" edge="1" parent="1" source="p_csv" style="endArrow=classic;html=1;strokeColor=#000000;strokeWidth=1.1;fontSize=9.5;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="ext_csv" value="Appends [File I/O]">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_sup_ext" edge="1" parent="1" source="p_supplier" style="endArrow=classic;dashed=1;dashPattern=5 5;html=1;strokeColor=#000000;strokeWidth=1.1;fontSize=9.5;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="ext_supplier" value="Sends order [Stub]">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
